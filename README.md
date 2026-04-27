@@ -42,3 +42,4 @@ kmeans-customer-segmentation/
 │   └── cluster.png
 │
 └── README.md"# AI-KMeans-Customer-Segmentation" 
+"# AI-KMeans-Customer-Segmentation" 
